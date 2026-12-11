@@ -36,8 +36,11 @@
 		"doubleWide" : false,
 		"abilities" : {
 			"call" : {
-				"type" : "SUMMON_GUARDIANS",
-				"subtype" : "ark_penguin",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"addInfo" : {
+					"creature" : "ark-town:ark_penguin"
+				},
 				"val" : 40
 			},
 			"spellpower" : {
