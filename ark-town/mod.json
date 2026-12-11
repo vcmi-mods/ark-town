@@ -13,7 +13,7 @@
 		"an-expansion.skills.warfare"
 	],
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"french" : {
 		"name" : "Arche",
