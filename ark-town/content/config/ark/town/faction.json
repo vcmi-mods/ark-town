@@ -3,7 +3,9 @@
 		"name" : "Ark",
 		"alignment" : "neutral",
 		"boat" : "boatFortress",
-		"nativeTerrain" : ["snow"],
+		"nativeTerrain" : [
+			"snow"
+		],
 		"creatureBackground" : {
 			"120px" : "ark/creaturebg120px",
 			"130px" : "ark/creaturebg130px"
